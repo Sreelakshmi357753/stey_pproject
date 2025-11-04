@@ -1,0 +1,1468 @@
+* {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+	background: transparent;
+	font-weight: normal;
+	text-decoration: none;
+	outline: none;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+ol,
+ul {
+	list-style: none;
+}
+
+del {
+	text-decoration: line-through;
+}
+
+body {
+	font-family: "GT-Eesti", Arial, Helvetica, sans-serif;
+	font-size: 17px;
+	color: #FEF7F2;
+	overflow-x: hidden;
+	min-width: 320px;
+	font-weight: 500;
+}
+
+input,
+textarea,
+select {
+	font-family: "GT-Eesti", Arial, Helvetica, sans-serif;
+	font-weight: 500;
+}
+
+a {
+	color: #2B1B12;
+}
+
+a:hover,
+.submit:hover {
+	filter: alpha(opacity=85);
+	-moz-opacity: 0.85;
+	-khtml-opacity: 0.85;
+	opacity: 0.85;
+}
+
+.thumb {
+	display: block;
+}
+
+.thumb img {
+	display: block;
+	width: 100%;
+}
+
+p {
+	line-height: 1.6em;
+	font-size: 16px;
+	font-family: "GT-Eesti", Arial;
+	font-weight: 500;
+	color: #4F3527;
+}
+
+
+.hidden {
+	display: none;
+}
+
+br.clear {
+	clear: both;
+	line-height: 0;
+}
+
+.wrapper {
+	width: 90%;
+	margin: 0 auto;
+	
+}
+
+@font-face {
+	font-family: 'Montserrat-Regular';
+	src: url('../fonts/Montserrat-Regular.woff2') format('woff2');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Montserrat-Medium';
+	src: url('../fonts/Montserrat-Medium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Montserrat-Light';
+	src: url('../fonts/Montserrat-Light.woff2') format('woff2');
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Montserrat-SemiBold';
+	src: url('../fonts/Montserrat-SemiBold.woff2') format('woff2');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Montserrat-ExtraLight';
+	src: url('../fonts/Montserrat-ExtraLight.woff2') format('woff2');
+	font-weight: 200;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Montserrat-Bold';
+	src: url('../fonts/Montserrat-Bold.woff2') format('woff2');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Montserrat-ExtraBold';
+	src: url('../fonts/Montserrat-ExtraBold.woff2') format('woff2');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+::placeholder {
+	color: #C0CCDA;
+	opacity: 1;
+}
+
+section#one {
+	background-color: #FEF7F2;
+	position: relative;
+
+}
+
+section#one .wrapper {}
+
+
+section#one .one {
+	padding: 30px 0;
+	margin-bottom: 100px;
+
+}
+
+
+section#one .one header {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	align-items: center;
+}
+
+section#one .one header h1 {}
+
+section#one .one header h1 img {
+	display: block;
+	width: 100%;
+}
+
+section#one .one header nav {
+	display: flex;
+	justify-content: space-between;
+	width: 70%;
+}
+
+section#one .one header nav ul.left {
+	display: flex;
+	justify-content: space-between;
+	margin-left: -6%;
+	width: 52%;
+	align-items: center;
+
+}
+
+section#one .one header nav ul.left li {
+	width: 1.3%;
+}
+
+section#one .one header nav ul.left li a {
+	font-size: 21px;
+	font-family: 'Montserrat-Bold';
+
+
+
+}
+
+section#one .one header nav ul.right {
+	display: flex;
+	justify-content: space-between;
+	width: 22%;
+	align-items: center;
+
+
+}
+
+section#one .one header nav ul.right li {}
+
+section#one .one header nav ul.right li a {}
+
+section#one .one header nav ul.right li a img {
+	display: block;
+	width: 100%;
+}
+
+section#one .one header nav ul.right button a {
+	background: #2B1B12;
+	padding: 13px 27px;
+	color: #fff;
+	border-radius: 8px;
+	font-family: 'Montserrat-Bold';
+	font-size: 18PX;
+
+}
+
+
+
+section#one .sportlight {
+
+	height: 81vh;
+	display: flex;
+	justify-content: space-between;
+}
+
+section#one .sportlight .left {}
+
+section#one .sportlight .left h1 {
+	color: #2B1B12;
+	font-family: 'Montserrat-Bold';
+	font-size: 87px;
+	/* font-weight: 800; */
+	width: 61%;
+	margin-bottom: 25px;
+
+}
+
+section#one .sportlight .left p {
+	margin-top: 15px;
+	font-size: 24px;
+	font-family: 'Montserrat-Bold';
+
+	width: 44%;
+	margin-bottom: 55px;
+}
+
+section#one .sportlight .left button a {
+	background: #2B1B12;
+	padding: 18px 41px;
+	color: #fff;
+	border-radius: 15px;
+
+	font-size: 20px;
+	font-family: 'Montserrat-Bold';
+
+}
+
+section#one .sportlight .left button a {}
+
+section#one .sportlight .right {}
+
+section#one .sportlight .right img {
+	display: block;
+	width: 149%;
+	margin-top: -35%;
+	margin-left: -41%;
+}
+
+section#one ul.box {
+	background-color: #DDC7BB;
+	padding: 40px 12px;
+	display: flex;
+	justify-content: space-around;
+	border-radius: 12px;
+	width: 80%;
+	margin: 0 auto;
+	position: absolute;
+	top: 94%;
+	right: 0;
+	left: 10px;
+
+}
+
+section#one ul.box li {
+	background-color: #FBF5F1;
+	padding: 15px 7px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 15%;
+	border-radius: 5px;
+
+}
+
+section#one ul.box li span {
+	color: #695346;
+	/* margin-left: -38%; */
+	font-family: 'Montserrat-Bold';
+
+}
+
+section#one ul.box li img {}
+
+section#one ul.box button {
+	background-color: #2B1B12;
+	padding: 16px 50px;
+
+	border-radius: 5px;
+	font-family: 'Montserrat-Bold';
+
+}
+
+section#one ul.box button a {
+	font-size: 18px;
+	color: #fff;
+}
+
+
+#two {
+	background-color: #fff;
+
+}
+
+#two .wrapper {}
+
+#two .main {
+	padding: 60px 0;
+	margin-top: 10%;
+	/* margin-bottom: 100px; */
+	display: flex;
+	justify-content: space-between;
+
+}
+
+#two .main .right {}
+
+#two .main .right img {
+	display: block;
+	width: 140%;
+}
+
+#two .main .left {
+	margin-right: -15%;
+	margin-top: -43px;
+}
+
+#two .main .left h1 {
+
+	font-size: 52px;
+	width: 40%;
+	color: #2B1B12;
+	margin-left: 13%;
+	/* font-weight: 900; */
+	margin-bottom: 34px;
+	margin-top: 25px;
+	line-height: 149%;
+	font-family: 'Montserrat-ExtraBold';
+
+}
+
+#two .main .left p {
+	font-family: 'Montserrat-Bold';
+
+	width: 36%;
+	font-size: 22px;
+
+	margin-left: 13%;
+	margin-bottom: 24px;
+	line-height: 160%;
+}
+
+#two .main .left ul {
+	display: flex;
+	justify-content: space-evenly;
+	margin-left: -5%;
+	position: relative;
+
+}
+
+#two .main .left ul li.one {
+	position: absolute;
+	top: 9%;
+	left: 16%;
+}
+
+#two .main .left ul li.one h1 {
+	width: 20%;
+	font-size: 44px;
+	font-family: 'Montserrat-Bold';
+
+
+}
+
+#two .main .left ul li.one span {
+	color: #4F3527;
+	font-size: 16px;
+	font-family: 'Montserrat-SemiBold';
+
+}
+
+#two .main .left ul li.two {
+	position: absolute;
+	top: 9%;
+	left: 29%;
+
+}
+
+#two .main .left ul li.two h1 {
+	width: 20%;
+	font-size: 44px;
+	font-family: 'Montserrat-Bold';
+
+}
+
+#two .main .left ul li.two span {
+	color: #4F3527;
+	font-size: 16px;
+	font-family: 'Montserrat-SemiBold';
+
+}
+
+#two .main .left ul li.three {
+	position: absolute;
+	top: 9%;
+	left: 41%;
+}
+
+#two .main .left ul li.three h1 {
+	width: 20%;
+	font-size: 44px;
+	font-family: 'Montserrat-Bold';
+
+}
+
+#two .main .left ul li.three span {
+	color: #4F3527;
+	font-size: 16px;
+	font-family: 'Montserrat-SemiBold';
+
+}
+
+#three {
+	background-color: #fff;
+}
+
+#three .wrapper {}
+
+#three .main1 {
+	padding: 60px 0;
+	margin-top: 40px;
+	/* margin-bottom: 100px; */
+	margin-top: 30px;
+
+
+}
+
+#three .main1 h1 {
+
+	font-size: 51px;
+	font-family: 'Montserrat-ExtraBold';
+	text-align: center;
+	color: #2B1B12;
+	margin-bottom: 25px;
+}
+
+#three .main1 p.para {
+
+	font-family: 'Montserrat-Bold';
+
+	font-size: 22px;
+	line-height: 160%;
+	text-align: center;
+	width: 34%;
+	margin: 0 auto;
+	margin-bottom: 30px;
+}
+
+#three .main1 ul.box1 {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+
+}
+
+#three .main1 ul.box1 li {
+	background-color: #DDC7BB;
+
+	padding: 45px 45px;
+	border-radius: 8px;
+	margin-top: 56px;
+	width: 20.5%;
+}
+
+#three .main1 ul.box1 li div.img {
+	background-color: #FBF5F1;
+	padding: 6px 12px;
+	border-radius: 8px;
+	margin-bottom: 5%;
+	width: 32%;
+}
+
+#three .main1 ul.box1 li div.img img {
+	display: block;
+	width: 100%;
+}
+
+#three .main1 ul.box1 li h4 {
+	color: #2B1B12;
+	font-size: 22px;
+	font-family: 'Montserrat-Bold';
+
+	margin-bottom: 10px;
+
+}
+
+#three .main1 ul.box1 li p {
+	color: #4F3527;
+	font-size: 20px;
+	font-family: 'Montserrat-SemiBold';
+
+	width: 94%;
+}
+
+#four {
+	background-color: #fff;
+}
+
+#four .wrapper {
+	width: 90%;
+	margin: 0 auto;
+}
+
+#four .residence {
+	padding: 60px 0;
+	/* margin-top: 40px; */
+}
+
+#four .residence h1 {
+	font-weight: 800;
+	font-size: 40px;
+	color: #2B1B12;
+	text-align: center;
+	font-family: 'Montserrat-ExtraBold';
+
+	margin-bottom: 80px;
+
+}
+
+#four .residence ul {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+
+#four .residence ul li {
+	width: 32%;
+	margin-bottom: 40px;
+}
+
+#four .residence ul li img.image {
+	display: block;
+	border-radius: 16px 16px 0 0;
+	width: 100%;
+}
+
+#four .residence ul li div.boxx {
+	background-color: #DDC7BB;
+	padding: 42px 30px;
+	border-radius: 0 0 16px 16px;
+
+}
+
+#four .residence ul li div.boxx a {
+	display: flex;
+	align-items: center;
+	margin-bottom: 20px;
+}
+
+#four .residence ul li div.boxx a h4 {
+	font-size: 20px;
+	margin-left: 10px;
+	font-family: 'Montserrat-Bold';
+
+
+}
+
+#four .residence ul li div.boxx ul.smallbox {
+	display: flex;
+	justify-content: space-between;
+}
+
+#four .residence ul li div.boxx ul.smallbox li.two {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 29%;
+
+}
+
+#four .residence ul li div.boxx ul.smallbox li.two img.room {
+	background-color: #fff;
+	padding: 3px 3px;
+	border-radius: 8px;
+
+}
+
+#four .residence ul li div.boxx ul.smallbox li.two img.size {
+	background-color: #fff;
+	padding: 5px 6px;
+	border-radius: 8px;
+	/* left: 154px; */
+
+}
+
+#four .residence ul li div.boxx ul.smallbox li.two h6 {
+	font-family: 'Montserrat-SemiBold';
+	font-size: 22px;
+	color: #4F3527;
+	margin-left: 15px;
+}
+
+#four .residence ul li .bottom {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+#four .residence ul li .bottom button {}
+
+#four .residence ul li .bottom button a {
+	color: #fff;
+	font-size: 18px;
+	font-family: 'Montserrat-SemiBold';
+
+	background-color: #2B1B12;
+	background: #2B1B12;
+	padding: 18px 41px;
+
+	border-radius: 15px;
+
+}
+
+#four .residence ul li .bottom h3 {
+	font-size: 26px;
+	font-family: 'Montserrat-Bold';
+	color: #4F3527;
+
+
+}
+
+
+#about {
+	background-color: #FEF7F2;
+
+}
+
+#about .wrapper {}
+
+#about .top {
+	padding: 90px 0;
+}
+
+#about .top h1 {
+	color: #2B1B12;
+	font-size: 58px;
+	text-align: center;
+	font-family: 'Montserrat-ExtraBold';
+	width: 25%;
+	margin: 0 auto;
+	margin-bottom: 80px;
+
+}
+
+#about .top ul {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+
+#about .top ul li {
+	width: 28%;
+	/* position: relative; */
+}
+
+#about .top ul li img.img1 {
+	display: block;
+	width: 100%;
+	border-radius: 10px 10px 0 0;
+}
+
+#about .top ul li div {
+	background-color: #DDC7BB;
+	padding: 42px 8px;
+	border-radius: 0 0 10px 10px;
+
+
+}
+
+#about .top ul li div .right {
+	display: flex;
+	/* justify-content: space-evenly; */
+	align-items: center;
+	margin-left: 13px;
+	margin-top: -10%;
+}
+
+#about .top ul li div .right img {
+	display: block;
+	/* width: 100% ; */
+	margin-bottom: 4%;
+}
+
+#about .top ul li div .right img.box-img {
+	border-radius: 50%;
+}
+
+#about .top ul li div .right h3 {
+	margin-left: 12px;
+	color: #2B1B12;
+	font-family: 'Montserrat-Bold';
+	margin-top: -10%;
+	font-size: 24px;
+}
+
+#about .top ul li .second {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: -23%;
+	margin-left: 15%;
+}
+
+#about .top ul li .second span {
+	color: #2B1B12;
+	font-family: 'Montserrat-SemiBold';
+	font-size: 20px;
+}
+
+#about .top ul li div .second .star {
+	display: flex;
+	/* justify-content: space-between; */
+	background-color: #fff;
+	padding: 3px 6px;
+	border-radius: 5px
+}
+
+#about .top ul li div .second .star img {
+	display: block;
+	width: 100%;
+	margin-right: 20px;
+
+}
+
+#about .top ul li div .second .star h3 {
+	color: #2B1B12;
+	font-family: 'Montserrat-SemiBold';
+	margin-left: -12%;
+
+}
+
+
+#about .top ul li p {
+	font-size: 22px;
+	color: #4F3527;
+	font-family: 'Montserrat-SemiBold';
+	margin-left: 13px;
+	width: 64%;
+	margin-top: -20px;
+
+}
+
+
+
+#help {
+	background-color: #fff;
+}
+
+#help .wrapper {}
+
+#help .user {
+	height: 53vh;
+	padding: 90px 0;
+}
+
+#help .user h1 {
+	margin: 0 auto;
+	text-align: center;
+	font-size: 55px;
+	color: #2B1B12;
+	font-family: 'Montserrat-ExtraBold';
+	width: 40%;
+	margin-bottom: 61px;
+	margin-top: 20px;
+}
+
+#help .user div.center {
+	display: flex;
+	justify-content: space-between;
+	position: relative;
+
+
+}
+
+#help .user div.center .flx {
+	display: flex;
+	/* justify-content: space-around; */
+	position: absolute;
+
+	left: 32%;
+
+	align-items: center;
+}
+
+#help .user div.center .flx img {
+	display: block;
+	/* width: 100%; */
+}
+
+#help .user div.center .flx h2 {
+	color: #543E32;
+	font-size: 23px;
+	margin-left: 11px;
+	font-family: 'Montserrat-Bold';
+
+}
+
+#help .user div.center .flx1 {
+	display: flex;
+	/* justify-content: space-around; */
+	position: absolute;
+	left: 58%;
+	align-items: center;
+
+}
+
+#help .user div.center .flx1 img {
+	display: block;
+	/* width: 17%; */
+}
+
+#help .user div.center .flx1 h2 {
+	color: #543E32;
+	font-family: 'Montserrat-Bold';
+	font-size: 23px;
+	margin-left: 11px;
+
+
+}
+
+#help .user div.serch {}
+
+#help .user div.serch ul {
+	display: flex;
+	/* justify-content: space-between; */
+	margin-top: 70px;
+	margin-bottom: 30px;
+}
+
+#help .user div.serch ul li.one {
+
+	background-color: #DDC7BB;
+	margin-left: 31%;
+	padding: 18px 66px;
+	display: flex;
+	align-items: center;
+	border-radius: 8px;
+	width: 26%;
+
+}
+
+#help .user div.serch ul li.one a {
+	display: flex;
+	justify-content: space-around;
+}
+
+#help .user div.serch ul li.one a img {
+	display: block;
+	width: 100%;
+	margin-right: 10px;
+}
+
+#help .user div.serch ul li.one a .input {
+
+	color: #543E32;
+	font-size: 18px;
+	font-family: 'Montserrat-SemiBold';
+
+}
+
+#help .user div.serch ul li.one a .input::placeholder {
+	color: #543E32;
+
+}
+
+#help .user div.serch ul li.two {
+	background-color: #2B1B12;
+	padding: 21px 44px;
+	border-radius: 8px;
+	margin-left: 20px;
+	font-family: 'Montserrat-SemiBold';
+
+
+}
+
+#help .user div.serch ul li.two .submit {
+	color: #fff;
+	font-family: 'Montserrat-SemiBold';
+	font-size: 18px;
+
+
+}
+
+
+footer {
+	background-color: #DDC7BB;
+	height: 54vh;
+}
+
+footer .wrapper {}
+
+footer ul {
+	padding: 90px 0;
+	display: flex;
+	/* flex-wrap: wrap; */
+
+
+}
+
+footer ul li {
+	width: 40%;
+	margin-top: 5%;
+}
+
+footer ul li img {
+	margin-bottom: -2%;
+}
+
+footer ul li p {
+	color: #4F3527;
+	font-size: 24px;
+	font-family: 'Montserrat-Bold';
+	width: 68%;
+	margin-top: 20px;
+
+}
+
+footer ul li h3 {
+	color: #2B1B12;
+	font-size: 26px;
+	font-family: 'Montserrat-Bold';
+
+}
+
+footer ul li a {
+	display: block;
+	color: #4F3527;
+	font-family: 'Montserrat-Bold';
+	font-size: 22px;
+	line-height: 3em;
+}
+
+footer ul li a img {}
+
+@media (max-width:980px) {
+	section#one .one header nav ul.right li {
+		display: none;
+
+	}
+	section#one .one header nav ul.right button a {
+		display: none;
+	}
+
+	section#one .sportlight .left h1 {
+
+		font-size: 50px;
+		width: 70%;
+
+	}
+
+	section#one .sportlight .left p {
+
+		width: 75%;
+	}
+
+	section#one ul.box {
+
+		padding: 30px 12px;
+		top: 91%;
+	}
+
+	#two .main .left {
+
+		width: 40%;
+
+	}
+
+	#two .main .right {
+		width: 40%;
+	}
+
+	#two .main .left {
+		margin-right: 0;
+
+	}
+
+	#two .main .left h1 {
+		font-size: 30px;
+		width: 90%;
+		margin-bottom: 15px;
+	}
+
+	#two .main .left p {
+		width: 88%;
+		font-size: 20px;
+		margin-bottom: 10px;
+	}
+
+	#two .main .left ul li.three h1 {
+		width: 16%;
+		font-size: 28px;
+
+	}
+
+	#two .main .left ul li.two h1 {
+		width: 20%;
+		font-size: 28px;
+	}
+
+	#two .main .left ul li.one h1 {
+		width: 20%;
+		font-size: 28px;
+
+	}
+
+	#two .main .left ul li.one {
+		left: -16%;
+	}
+
+	#two .main .left ul li.two {
+		left: 26%;
+	}
+
+	#two .main .left ul li.three {
+		left: 60%;
+	}
+
+	#three .main1 {
+		padding: 90px 0;
+	}
+
+	#three .main1 p.para {
+		width: 55%;
+	}
+
+	section#one ul.box li {
+		padding: 15px 4px;
+		width: 20%;
+
+	}
+
+	#three .main1 ul.box1 li {
+
+		width: 40%
+	}
+
+	#three .main1 ul.box1 {
+		justify-content: space-around;
+	}
+
+	#four .residence ul li {
+		width: 84%;
+	}
+
+	#four .residence ul {
+		justify-content: space-around;
+	}
+
+	#about .top h1 {
+		font-size: 59px;
+		width: 66%;
+	}
+
+	#about .top ul li {
+		width: 71%;
+		margin-bottom: 30px;
+	}
+
+	#about .top ul {
+		justify-content: space-around;
+	}
+
+	#about .top ul li p {
+		width: 90%;
+	}
+
+	#help .user h1 {
+		font-size: 31px;
+		height: 17vh;
+		width: 57%;
+		margin-bottom: 0;
+		margin-top: 0;
+	}
+
+	#help .user div.center .flx h2 {
+
+		font-size: 11px;
+		margin-left: 8px;
+	}
+
+	#help .user div.center .flx1 h2 {
+
+		font-size: 11px;
+		margin-left: 8px;
+	}
+
+	#help .user div.serch ul li.one {
+		width: 43%;
+		margin-left: 23%;
+	}
+
+	footer ul li {
+		width: 27%;
+	}
+
+	footer ul {
+	flex-wrap: wrap;
+
+		justify-content: space-evenly;
+	}
+
+	footer {
+		height: 94vh;
+	}
+}
+
+@media (max-width:760px) {
+	section#one .one header nav ul.right button a {
+		display: none;
+
+	}
+
+	section#one .one header nav ul.left {
+		width: 60%;
+	}
+
+	section#one .sportlight .left h1 {
+		font-size: 42px;
+		width: 87%;
+	}
+
+	section#one .sportlight .left p {
+		width: 79%;
+		font-size: 21px;
+	}
+
+	section#one .sportlight .left button a {
+		padding: 20px 53px;
+	}
+
+	section#one ul.box {
+		padding: 25px 20px;
+		top: 92%;
+		left: -4%;
+	}
+
+	section#one ul.box {
+		width: 84%;
+
+	}
+#two .main {
+   
+    margin: 0 auto;
+}
+	section#one ul.box li span {
+		font-size: 13px;
+	}
+
+	#two .main .left h1 {
+		font-size: 20px;
+		margin-left: -72px;
+	}
+
+	#two .main .left p {
+		font-size: 14px;
+		margin-left: -72px;
+	}
+
+	#two .main .left ul li.one {
+		left: -35%;
+
+	}
+
+	#two .main .left ul li.two {
+		left: 24%;
+	}
+
+	#two .main .left ul li.three {
+
+		left: 61%;
+	}
+
+	#two .main .right img {
+		display: block;
+		width: 100%;
+	}
+
+	#two .main .left ul li.one span {
+
+		margin-left: -65%;
+	}
+
+	#two .main .left ul li.two span {
+		margin-left: -96px;
+	}
+
+	#two .main .left ul li.three span {
+		margin-left: -83px;
+	}
+
+	#three .main1 ul.box1 li {
+		width: 36%;
+	}
+
+	#three .main1 ul.box1 li h4 {
+		font-size: 15px;
+	}
+
+	#three .main1 ul.box1 li p {
+		font-size: 11px;
+		width: 100%;
+	}
+
+	#three .main1 ul.box1 {
+		justify-content: space-around;
+		width: 92%;
+		margin-left: 9%;
+		margin: 0 auto;
+	}
+
+	#four .residence ul {
+		justify-content: space-around;
+		/* margin-right: 12%; */
+		margin-left: 14%;
+        margin: 0 auto;
+	}
+
+	#four .residence ul li div.boxx ul.smallbox li.two h6 {
+		    
+        font-size: 13px;
+		width: 68%;
+	}
+    #about .top ul {
+        margin-left: 12%;
+        margin: 0 auto;
+    }
+	#about .top ul {
+		margin-left: 12%;
+	}
+
+	#about .top h1 {
+		font-size: 55px;
+		width: 74%;
+	}
+
+	#about .top ul li p {
+		font-size: 15px;
+	}
+
+	#help .user div.serch ul {
+		margin-top: 74px;
+		margin-left: 29px;
+	}
+
+	#four .residence ul li .bottom {
+
+		justify-content: space-between;
+	}
+
+	#help .user div.center .flx {
+		left: 20%;
+	}
+
+	#help .user div.serch ul li.one {
+		width: 54%;
+		margin-left: 9%;
+	}
+
+	footer ul li {
+		width: 38%;
+	}
+
+	footer ul {
+		margin-left: 12%;
+	flex-wrap: wrap;
+
+	}
+
+	footer {
+		height: 100vh;
+	}
+
+	footer ul li p {
+		font-size: 18px;
+		width: 81%;
+	}
+
+	footer ul li a {
+		font-size: 15px;
+	}
+
+	footer ul li h3 {
+		font-size: 20px;
+	}
+}
+
+@media (max-width:480px) {
+
+
+	section#one .one header nav ul.left li a {
+		font-size: 14px;
+
+	}
+
+	section#one .sportlight .right img {
+		display: none;
+
+	}
+
+	section#one .sportlight .left h1 {
+		font-size: 48px;
+		width: 97%;
+	}
+
+	section#one .sportlight .left p {
+		width: 100%;
+		font-size: 24px;
+
+	}
+
+	section#one .sportlight .left button a {
+		padding: 24px 83px;
+	}
+
+	section#one ul.box {
+		display: none;
+	}
+
+	section#one .sportlight {
+		height: 58vh;
+	}
+
+	#two .main .left h1 {
+		font-size: 14px;
+		margin-left: -55px;
+	}
+
+	#two .main .left p {
+		font-size: 10px;
+		margin-left: -51px;
+	}
+
+	#two .main .left ul li.one span {
+		margin-left: -74%;
+		font-size: 12px;
+	}
+
+	#two .main .left ul li.two span {
+		margin-left: -64px;
+		font-size: 12px;
+	}
+
+	#two .main .left ul li.three span {
+		margin-left: -72px;
+		font-size: 12px;
+	}
+
+	#two .main .left ul li.one {
+		left: -90%;
+	}
+
+	#two .main .left ul li.two {
+		left: -12%;
+	}
+
+	#three .main1 p.para {
+		width: 82%;
+		font-size: 18pX;
+	}
+
+	#three .main1 h1 {
+		font-size: 41px;
+	}
+
+	#three .main1 ul.box1 li {
+		width: 68%;
+		margin-left: -14%;
+	}
+
+	#four .residence ul {
+		margin-left: -7%;
+	}
+
+	#four .residence ul li .bottom {
+		display: flex;
+		justify-content: space-between;
+		/* align-items: center; */
+	}
+
+	#about .top ul {
+		margin-left: -10%;
+	}
+
+	#help .user h1 {
+		font-size: 25px;
+	}
+
+	#help .user div.center .flx h2 {
+		font-size: 7px;
+	}
+
+	#help .user div.center .flx1 h2 {
+		font-size: 7px;
+		margin-left: 8px;
+	}
+
+	#help .user div.serch ul li.one a .input {
+		font-size: 8px;
+	}
+
+	#help .user div.serch ul li.two .submit {
+		font-size: 10px;
+	}
+
+	#help .user div.serch ul {
+		margin-top: 65px;
+		margin-left: -20px;
+	}
+		footer ul {
+	flex-wrap: wrap;
+
+		}
+
+	footer ul li p {
+		font-size: 15px;
+	}
+
+	footer ul li a {
+		font-size: 11px;
+	}
+
+	footer {
+		height: 81vh;
+	}
+}
